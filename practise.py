@@ -30,5 +30,6 @@
 # print("lenght in sqr lenght : ", lenght**2)
 
 
-name_id=(input("Enter the user input: "))
-print((name_id))
+# name_id=(input("Enter the user input: "))
+# print((name_id))
+
