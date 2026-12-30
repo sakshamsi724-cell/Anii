@@ -9,7 +9,7 @@
 # f =open("newfile.txt",'r')
 # print(f.read())
 # f.close
-                                  #1 method of python
+#                                 #   1 method of python
 # f=open("newfile.txt",'r')
 # print(f.read())
 # f.close
@@ -26,13 +26,13 @@
 # f.write("shriyanka")
 # f.close
 
- # f=open("newfile.txt",'w')
+# f=open("newfile.txt",'w')
 # f.writelines(["shreya roy\n","tom\n","jerry\n"])     # multiple data stored in strings as list
 # f.close
 
 # file=open("newfile.dat",'wb')
 # file.write(b"hello badboy")
-# file.close                             binary num of string write in python
+# # file.close                             binary num of string write in python
 
 # with open("newfile.txt",'r') as file:
 #     file = file.read()

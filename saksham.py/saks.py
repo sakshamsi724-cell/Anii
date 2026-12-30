@@ -40,7 +40,7 @@
 
 # fruits = ['apple','banana','orange','mango']
 # fruits[1]= 'gauvava'
-#  print(fruits)
+# print(fruits)
 
 # for i in range(1,11):
 #     print(f"5*{i} = {5 * i}")
@@ -76,7 +76,7 @@
 
 # def saksham(name):
 #     print("say hello")
-                        #    1! dout
+#                         #    1! dout
 # saksham("saksham")
 # saksham("saksham")
 
@@ -115,7 +115,7 @@
     
 # def saksham(name="saksham",age=20,city="saharanpur"):
 #     return 'my name is %s  and i am %d years old and i am from %s'%(name,age,city)
-                                                 #default values give if we are not assinged any values
+#                                                 #  default values give if we are not assinged any values
 # print(saksham('saksham',23,'nalhera gujjar'))
 
 # def joy(first_name,last_name):
@@ -136,27 +136,27 @@
 
 # def logic(name,age,city):
 #     return f'my name is {name} i am {age} year old i am from {city}'
-                                #if built in fnction assinged as another values
+#                                 # if built in fnction assinged as another values
 # result = logic('saksham',20,'dehradun')
 # print(result)
 
-# * arbitary arguments
-# if we use *(only one astricks it means we use positional arguments only not use keywords/defaultarguments)
+# # * arbitary arguments
+# # if we use *(only one astricks it means we use positional arguments only not use keywords/defaultarguments)
  
 # def norway(*name):
 #     return f'my name is {name}'
 
 # print(norway('saksham','waliya'))
 
-# if we use **(two astricks it means we use keywods\default values )
+# # if we use **(two astricks it means we use keywods\default values )
 
 # def seff(**name):
 #     return f"{name['name']} {name['last']}"
 
 # print(seff(name='jony',last='noy'))
 
-#local value='particular function to use this code'
-#global value='use any funtion to use this code'
+# # local value='particular function to use this code'
+# # global value='use any funtion to use this code'
 
 # def variable():
 #     num=10
@@ -178,6 +178,7 @@
 #     return f'my name is {name}'
 
 # print(saksham())
+
 
 
 

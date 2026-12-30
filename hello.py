@@ -1,104 +1,110 @@
-# '''print("="*12,"\n" + "welcome to python\n" + "^!"*12)'''
-# '''num_one=12
+# print("="*12,"\n" + "welcome to python\n" + "^!"*12)
+
+# num_one=12
 # num_two=18
-# total=num_one+ num_two'''
-# '''num_one=12
+# total=num_one+ num_two
+
+# num_one=12
 # num_two=18
-# sub_1=num_two-num_one'''
-# '''num_one=13
+# sub_1=num_two-num_one
+# num_one=13
 # num_two=69
-# multiple=num_one*num_two'''
-# '''num_one=17
+# multiple=num_one*num_two
+# num_one=17
 # num_two=289
-# divided=num_two/num_one'''
-# '''num_one=89
+
+# divided=num_two/num_one
+# num_one=89
 # num_two=17
-# remeinder=num_one%num_two'''
-# '''num_one=89
+# remeinder=num_one%num_two
+# num_one=89
 # num_two=12
-# floor_division=num_one//num_two'''
-# '''radius=35
-# area_of_C=22/7*35**2'''
-# #radius=42
-# #CC=2*22/7*42
-# # sample_22='my name is saksham'
-# # sample_23='waliya'
-# # print(sample_22 + sample_23)
 
-# # num__01 = int(input("the num one : "))
-# # num__02 = int(input("the num two : "))
-# # sum = num__01 + num__02
-# # print(sum)
+# floor_division=num_one//num_two
+# radius=35
+# area_of_C=22/7*35**2
 
-# # num_one = int(input("enter the no : "))
-# # num_two = int(input("enter the no : "))
-# # subtract = num_one - num_two
-# # print(subtract)
+# radius=42
+# CC=2*22/7*42
 
-# # num_01 = int(input("enter the no : "))
-# # num_02 = int(input("enter the no : "))
-# # multiple = num_01 * num_02
-# # print(multiple)
+# sample_22='my name is saksham'
+# sample_23='waliya'
+# print(sample_22 + sample_23)
 
-# # num_one = float(input("enter the no : "))
-# # num_two = float(input("enter the no : "))
-# # divide = num_one/num_two
-# # print(divide)
+# num__01 = int(input("the num one : "))
+# num__02 = int(input("the num two : "))
+# sum = num__01 + num__02
+# print(sum)
 
-# # nu__01 = int(input("enter the no : "))
-# # nu__02 = int(input("enter the no : "))
-# # remeinder = nu__01%nu__02
-# # print(remeinder)
+# num_one = int(input("enter the no : "))
+# num_two = int(input("enter the no : "))
+# subtract = num_one - num_two
+# print(subtract)
 
-# # no__1 = int(input("enter the no : "))
-# # no__2 = int(input("enter the no : "))
-# # floor_divisor = no__1//no__2
-# # print(floor_divisor)
+# num_01 = int(input("enter the no : "))
+# num_02 = int(input("enter the no : "))
+# multiple = num_01 * num_02
+# print(multiple)
 
-# # name = str(input(" my name is : "))
-# # last = str(input("singh"))
-# # print("how are you today?" , name)
+# num_one = float(input("enter the no : "))
+# num_two = float(input("enter the no : "))
+# divide = num_one/num_two
+# print(divide)
 
-# # num__01 = int(input(98))
+# nu__01 = int(input("enter the no : "))
+# nu__02 = int(input("enter the no : "))
+# remeinder = nu__01%nu__02
+# print(remeinder)
 
-# # print(type(num__01))
+# no__1 = int(input("enter the no : "))
+# no__2 = int(input("enter the no : "))
+# floor_divisor = no__1//no__2
+# print(floor_divisor)
 
-# # num_01 = (input(98))
-# # print(type(num_01))
+# name = str(input(" my name is : "))
+# last = str(input("singh"))
+# print("how are you today?" , name)
 
-# # radius = int(input("enter the radius : "))
-# # # area = 3.14*radius**2
-# # circumfarance = 2*3.14*radius
-# # print("the circumfarance of the circle", circumfarance)
+# num__01 = int(input(98))
 
-# # num_02 =bool(input(9.8))
-# # print(type(num_02))
-# # import calendar
-# # print(calendar.calendar(2025))
+# print(type(num__01))
 
-# # normal =str(input("enter your course"))
+# num_01 = (input(98))
+# print(type(num_01))
 
-# # length = int(input("enter the length of the rectangle : "))
-# # breath = int(input("enter the breath of the rectangle : "))
-# # area = length * breath
-# # perimeter = (2*(length + breath))
+# radius = int(input("enter the radius : "))
+# # area = 3.14*radius**2
+# circumfarance = 2*3.14*radius
+# print("the circumfarance of the circle", circumfarance)
 
-# # side = int(input("enter the side of the square : "))
-# # area = side ** 2
+# num_02 =bool(input(9.8))
+# print(type(num_02))
+# import calendar
+# print(calendar.calendar(2025))
 
-# # name = str(input("enater your named :  "))
-# # print("how are you today ?" ,name ,'i am fine')
-# # print("!^"*13, "\n" + "hello saksham\n" + "&^"*12)
+# normal =str(input("enter your course"))
 
-# # name =str(input("my name is: "))
-# # age = str(input("enter age : "))
+# length = int(input("enter the length of the rectangle : "))
+# breath = int(input("enter the breath of the rectangle : "))
+# area = length * breath
+# perimeter = (2*(length + breath))
 
-# # print ("what is your name?",name)
-# # print ("age: " , age)
-# # marks = [23.4, 78.9, 78.5, 56.8]
+# side = int(input("enter the side of the square : "))
+# area = side ** 2
 
-# # print(marks)
-# # print(len(marks))
+# name = str(input("enater your named :  "))
+# print("how are you today ?" ,name ,'i am fine')
+# print("!^"*13, "\n" + "hello saksham\n" + "&^"*12)
+
+# name =str(input("my name is: "))
+# age = str(input("enter age : "))
+
+# print ("what is your name?",name)
+# print ("age: " , age)
+# marks = [23.4, 78.9, 78.5, 56.8]
+
+# print(marks)
+# print(len(marks))
 
 # # [name = "saksham waliya ",]
 
@@ -111,22 +117,22 @@
 # stream = "science "
 # game = "kabbadi, cricket"
 # threats = "family background"
-# # print("my name is %s\n my age is %d" %(name,age)) 
-# # print(f"my name is {name} year old {age}")
-# # print("my name is {} \n my age is {}\n i live in {}".format(name , age, address))
-# # print ("my name is %s\nmy age is %d\ni live in %s"%(name ,age ,address))
-# # print (f"my name is {name}\ni'm {age} year old\ni live in {address}")
-# # print (f"my name is {name}\ni live in {address}\ni'm {age} year old\nhighest education {qualification}")
-# # print("my name is %s\ni live in %s\nI'm %d year old\ncurrntly persuing study %s"%(name,address,age,institute))
-# # print(type(input()))
+# print("my name is %s\n my age is %d" %(name,age)) 
+# print(f"my name is {name} year old {age}")
+# print("my name is {} \n my age is {}\n i live in {}".format(name , age, address))
+# print ("my name is %s\nmy age is %d\ni live in %s"%(name ,age ,address))
+# print (f"my name is {name}\ni'm {age} year old\ni live in {address}")
+# print (f"my name is {name}\ni live in {address}\ni'm {age} year old\nhighest education {qualification}")
+# print("my name is %s\ni live in %s\nI'm %d year old\ncurrntly persuing study %s"%(name,address,age,institute))
+# print(type(input()))
 # n = '8'
 # print(int(n) + 2)
 # a = [1, 2]
 # b = a
 # c = [1, 2]
 # print(a is b, a is c, a == c)
-# class = 10
-# print(class)
+# clint = 10
+# print(clint)
 
 # num_01 = int(input("Enter the num : "))
 # num_02 = int(input("Enter the num : "))
@@ -174,7 +180,8 @@
 
 # num01 = int(input('Enter the num : '))
 # num02 = int(input("Enter the num : "))
-# Operation = input("Enter symbol : ")            calculater python
+# Operation = input("Enter symbol : ")           
+# # calculater python
 
 # if Operation == '+':
 #     print(num01 + num02)
@@ -217,7 +224,8 @@
 # print(fehrenheit)
 
 # if num_01 > num_02:
-#     print(f"{num_01} is greater ")   two  num which one is greater
+#     print(f"{num_01} is greater ")  
+#     # two  num which one is greater
 
 # else:
 #     print(f"{num_02} is greater")
@@ -225,36 +233,44 @@
 # for i in range (1,10):
 #     print(i)
 
-# for i in reversed(range(1,10)): reversed num in python
+# for i in reversed(range(1,10)):
+#     #  reversed num in python
 #     print(i)
 
-# for i in range (10 , 1 ,-1):   reversed num 
+# for i in range (10 , 1 ,-1):  
+#     #  reversed num 
 #     print(i)
 
-# for i in range(1,11):      table in python
+# for i in range(1,11):      
+#     # table in python
 #     print(f"5 * {i} = {5 * i}")
 
-# for i in range(1, 11):       table in python
+# for i in range(1, 11):       
+#     # table in python
 #     print(F" 9*{i} = {9 * i}")
 
 # for i in range (5):
-#     print ()             counting in line 
+#     print ()            
+#     # counting in line 
 #     for j in range (5):
 #         print(j,end=" ")
 
 # for i in range (5):
 #     print()
-#     for j in range (5):   format of traingle
+#     for j in range (5):  
+#         #  format of traingle
 #         print("*", end="")
 
 # for i in range(7):
 #     print()
-#     for j in range (i):   making in triangle of the num
+#     for j in range (i):   
+#         # making in triangle of the num
 #         print(j,end=" ")
 
 # for i in range (1,6):
 #     print()
-#     for j in range (i):    multiple num in one like 1,22,333,4444,55555
+#     for j in range (i):   
+#         #  multiple num in one like 1,22,333,4444,55555
 #         print(i,end=" ")
 
 # i = 1
@@ -264,9 +280,10 @@
 
 # i = 0
 # while i < 100 :
-    # if i % 2 == 1:    odd num in while loop 
-    #     print(i)
-    # i += 1
+#     if i % 2 == 1:   
+#         #  odd num in while loop 
+#         print(i)
+#     i += 1
 
 # user_input = ""
 # while user_input .lower ()!= "new d block":

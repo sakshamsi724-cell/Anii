@@ -126,3 +126,428 @@
 # SELECT Name AS StudentName FROM Students;
 # SELECT * FROM Students WHERE Name LIKE '%Rah%';
 # SELECT * FROM Students LIMIT 10;
+
+# !below all these code use for user databases
+
+#  Create database
+# CREATE DATABASE student_db;
+
+# -- Create user
+# CREATE USER 'saii'@'localhost' IDENTIFIED BY 'Saii@123';
+
+# -- Give all permissions
+# GRANT ALL PRIVILEGES ON student_db.* TO 'saii'@'localhost';
+
+# -- Check permissions
+# SHOW GRANTS FOR 'saii'@'localhost';
+
+# -- Remove INSERT permission
+# REVOKE INSERT ON student_db.* FROM 'saii'@'localhost';
+
+# -- Give SELECT and UPDATE permissions
+# GRANT SELECT, UPDATE ON student_db.* TO 'saii'@'localhost';
+
+# -- Remove all database permissions
+# REVOKE ALL PRIVILEGES ON student_db.* FROM 'saii'@'localhost';
+
+# -- Delete user--
+# DROP USER 'saii'@'localhost';
+
+# -- All tables in database
+# GRANT SELECT ON Office.* TO 'saii'@'localhost';
+
+# -- Only one table
+# GRANT SELECT ON Office.employees TO 'saii'@'localhost';
+
+# -- All databases and tables
+# GRANT SELECT ON *.* TO 'saii'@'localhost';
+
+# numbers = [10, 25, 45, 30, 15]
+
+# first = second = float('-inf')
+
+# for num in numbers:
+#     if num > first:
+#         second = first
+#         first = num
+#     elif num > second and num != first:
+#         second = num
+
+# print("Second highest:", second)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# # Important python term
+# #  flush=True is useful for:
+# # - Loading animations
+# # - Progress bars
+# # - Live output
+# # - Real-time logs
+# # - Displaying output during long-running programs
