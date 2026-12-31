@@ -112,6 +112,27 @@
 
 # print(df)
 
+# Q1. Electricity Bill Calculator
+
+# Write a function calculate_bill(units) that returns the total bill using these rates:
+
+# First 100 units: ₹5 per unit
+# Next 100 units: ₹7 per unit
+# Above 200 units: ₹10 per unit
+# If the bill is more than ₹2000, add a 5% surcharge
+
+# Q2. Start with a balance of ₹5000. Show this menu repeatedly until the user exits:
+
+# 	1. Check Balance   2. Deposit   3. Withdraw   4. Exit
+
+# Write deposit(balance, amount) and withdraw(balance, amount). Each must return the updated balance.
+
+# Rules:
+
+# A deposit must be greater than 0
+# A withdrawal must be greater than 0 and a multiple of 100
+# At least ₹500 must remain after a withdrawal
+# After 3 invalid menu choices in total, the program stops
 
 
 
